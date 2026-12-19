@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Starry Rider</string>
+    <string name="play">BEGIN</string>
+    <string name="retry">AGAIN</string>
+    <string name="garage">ATELIER</string>
+    <string name="levels">GALLERY</string>
+    <string name="resume">CONTINUE</string>
+    <string name="home">LOBBY</string>
+    <string name="paused">INTERLUDE</string>
+    <string name="best">BEST</string>
+    <string name="score">SCORE</string>
+    <string name="flips">TURNS</string>
+    <string name="gems">STARS</string>
+    <string name="new_best">NEW RECORD</string>
+    <string name="level_complete">COMPLETE</string>
+    <string name="crashed">FALLEN</string>
+    <string name="next_level">NEXT WORK</string>
+    <string name="equip">SELECT</string>
+    <string name="equipped">SELECTED</string>
+    <string name="control_hint">HOLD RIGHT: RIDE &amp; BACKFLIP  ·  LEFT: REVERSE &amp; TILT</string>
+    <string name="sound_on">Mute sound</string>
+    <string name="sound_off">Enable sound</string>
+    <string name="pause_game">Pause game</string>
+    <string name="back">Back</string>
+    <string name="open_themes">Palettes</string>
+    <string name="themes">PALETTES</string>
+    <string name="bikes">MACHINES</string>
+    <string name="settings">SETTINGS</string>
+    <string name="show_controls">Show Touch Controls</string>
+    <string name="show_controls_desc">Display subtle corner glyphs over touch zones</string>
+    <string name="sound_effects">Sound Effects</string>
+    <string name="haptics">Haptic Feedback</string>
+    <string name="done">DONE</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Starry Rider",
+  "description": "Minimalist Van Gogh-inspired one-touch stunt racer featuring swirling impasto skies, crescent loops, curated masterpiece palettes, and gilded bikes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
